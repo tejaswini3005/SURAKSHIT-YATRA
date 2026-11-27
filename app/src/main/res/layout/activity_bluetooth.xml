@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/pro_all"
+    android:gravity="center_horizontal"
+    tools:context=".BluetoothActivity">
+
+    <TextView
+        android:id="@+id/statusBluetoothTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textColor="#000"/>
+
+    <ImageView
+        android:id="@+id/bluetoothTv"
+        android:layout_width="100dp"
+        android:layout_height="143dp"
+        android:src="@drawable/bt"/>
+
+    <Button
+        android:id="@+id/onBtn"
+        android:minWidth="200dp"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#9AEDB6"
+        android:text="Turn On"></Button>
+
+    <Button
+        android:id="@+id/offBtn"
+        android:minWidth="200dp"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#9AEDB6"
+        android:text="Turn Off"
+       />
+
+    <Button
+        android:id="@+id/discoverableBtn"
+        android:minWidth="200dp"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Discoverable"
+        android:backgroundTint="#9AEDB6"
+        />
+
+    <Button
+        android:id="@+id/pairedBtn"
+        android:minWidth="200dp"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get Paired Devices"
+        android:backgroundTint="#9AEDB6"
+        />
+
+    <TextView
+        android:id="@+id/pairedTv"
+        android:minWidth="200dp"
+        android:text=""
+        android:textColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <ListView
+        android:id="@+id/pairedListView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    >
+
+    <item
+        android:id="@+id/menu_home_my_profile"
+        android:title="My Profile"
+        android:icon="@drawable/icon_my_profile"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/menu_home_contact_us"
+        android:title="SMS Telephony"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_home_about"
+        android:title="About Us"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_home_bluetooth"
+        android:title="Bluetooth"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_home_logout"
+        android:title="Logout"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_logout"/>
+
+</menu>

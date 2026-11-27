@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pro44">
+
+
+    <Button
+        android:id="@+id/playButton1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:textColor="@color/white"
+        android:backgroundTint="#360568"
+        android:text="Play" />
+
+    <TextView
+        android:id="@+id/podcastTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/playButton1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Listen Podcast in English"
+        android:textStyle="bold" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/podcastTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        android:progress="0" />
+
+    <Button
+        android:id="@+id/playButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Play"
+        android:textColor="@color/white"
+        android:backgroundTint="#360568"
+        android:layout_below="@id/seekBar"
+        android:layout_centerHorizontal="true" />
+
+    <TextView
+        android:id="@+id/podcastTitle2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/playButton2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Listen Podcast in Hindi"
+        android:textStyle="bold" />
+
+    <SeekBar
+        android:id="@+id/seekBar2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/podcastTitle2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        android:progress="0" />
+
+</RelativeLayout>

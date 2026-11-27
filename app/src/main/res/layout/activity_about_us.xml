@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pro_all"
+    tools:context=".AboutUsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Surakshit Yatra"
+            android:textSize="24sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal" />
+
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="Company Logo"
+            android:src="@drawable/my_logo" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mission and Vision:"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To enhance the Road safety and save lives by providing an intelligent and reliable Driver Alertness Security system that detects and mitigates driver fatigues, distractions and other safety risks, ensuring safer journey for all.
+So our application Surakshit yatra will help its drivers to take precautionary measure to save driver from getting into a particular situation called as highway hypnosis.Our mission is to educate people about the Highway Hypnosis Condition and save lives of people through our Basic yet innovative idea .
+We envision a future where our Application Surakshit yatra is a standard feature in every vehicle , contributing to a world with significantly reduced accidents , injuries , and fatalities on the road. We strive to continuously innovate and improve our technology to make driving safer and more secure for everyone.
+We came with some additional features like Emergency text message service , Virtual Assistance, Podcast section- to make your breaks interesting."
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:layout_marginTop="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contact Information:"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email: Surakshityatra18@gmail.com"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Phone: +91 9049671203"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Address: Government Polytechnic, Nagpur"
+            android:textSize="16sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team Members"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Name: Tejaswini Hanwate"
+            android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Role: Developer"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Name: Sarthak Manmode"
+            android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Role: Developer"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"
+            android:text="Name: Om Yerkar"
+            android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Role: Technical Writer"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Name: Devashri Kapse"
+            android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Role: Creative Head"
+            android:textSize="16sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Legal Information:"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="1. User Responsibilities:Users are responsible for operating their vehicles safely and complying with all applicable traffic laws and regulations. The Driver Alertness Security System (DASS) is an aid to driver alertness and does not replace the driver's primary responsibility for safe vehicle operation."
+            android:textSize="16sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="2. Data Privacy:We respect user privacy and are committed to protecting your personal information. Data collected by the DASS will be used in accordance with our Privacy Policy. Users should be aware that certain data, such as location and driving behavior, may be collected and used for system functionality."
+            android:textSize="16sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="3. Emergency Situations:In case of an emergency, users should prioritize their safety and follow appropriate emergency procedures. The Drivert is not a substitute for emergency response."
+            android:textSize="16sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="4. Legal Compliance:Users must comply with all local, state, and federal laws and regulations governing the use of in-vehicle technology and distracted driving."
+            android:textSize="16sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"
+            android:text="5. Updates and Maintenance:Drivert App may release updates to this alertness system. Users are responsible for keeping their systems up to date for optimal performance and safety."
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/feedbackButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Provide Feedback"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:backgroundTint="#9AEDB6"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/emailButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Send Email"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:backgroundTint="#9AEDB6"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/instagramButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Visit Instagram"
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:backgroundTint="#9AEDB6"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

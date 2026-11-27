@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ContactUsActivity"
+    android:background="@drawable/pro5"
+    android:orientation="vertical"
+    >
+
+    <EditText
+        android:id="@+id/et_contact_us_mobile_no"
+        android:layout_width="388dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="200dp"
+        android:fontFamily="sans-serif-condensed"
+        android:hint="Enter Your Mobile Number:"
+        android:inputType="number"
+        android:maxLength="10"
+        android:textColor="@color/white"
+        android:backgroundTint="#9AEDB6"
+        android:paddingLeft="20dp"
+        android:textColorHint="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:id="@+id/et_contact_us_message"
+        android:hint="Enter Your Message"
+        android:paddingLeft="20dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:backgroundTint="#9AEDB6"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_margin="16dp"
+        android:layout_gravity="center"
+        android:inputType="text"
+        android:background="@drawable/edittext_shape"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btn_contact_us_send"
+        android:text="Send"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        android:backgroundTint="#9AEDB6"
+        android:layout_margin="16dp"/>
+
+</LinearLayout>

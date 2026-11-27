@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DASSapp" parent="Theme.Material3.DayNight">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+
+    </style>
+
+    <style name="Theme.DASSapp" parent="Base.Theme.DASSapp" />
+    
+    <style name="myTabStyle" parent="TextAppearance.AppCompat">    //using tab apperance we fix size ,color of text
+
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+
+
+
+    </style>
+</resources>
